@@ -1,0 +1,9 @@
+name = "DBZed SQL"
+grammar = "sql"
+path_suffixes = ["dbsql"]
+line_comments = ["-- "]
+brackets = [
+    { start = "(", end = ")", close = true, newline = false },
+    { start = "'", end = "'", close = true, newline = false },
+    { start = "`", end = "`", close = true, newline = false },
+]

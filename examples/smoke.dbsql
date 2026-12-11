@@ -1,0 +1,2 @@
+SELECT 1 AS connected;
+SELECT 'hello; $() and quotes ''stay in SQL''' AS sample, '東京' AS city, NULL AS missing;

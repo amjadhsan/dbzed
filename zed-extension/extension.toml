@@ -1,0 +1,11 @@
+id = "mysql-worksheet"
+name = "DBZed"
+version = "0.1.0"
+schema_version = 1
+description = "Run MySQL queries and inspect schemas from Zed."
+repository = "https://github.com/amjadhsan/dbzed"
+authors = ["Amjad Hassan"]
+
+[grammars.sql]
+repository = "https://github.com/DerekStride/tree-sitter-sql"
+commit = "851e9cb257ba7c66cc8c14214a31c44d2f1e954e"

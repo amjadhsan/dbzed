@@ -1,0 +1,5 @@
+[package]
+name = "dbzed"
+version = "0.1.0"
+edition = "2024"
+description = "MySQL client for Zed SQL worksheets"

@@ -1,0 +1,39 @@
+[
+  {
+    "label": "DBZed: Run selection",
+    "command": "dbzed",
+    "args": ["run-selection"],
+    "save": "none",
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "DBZed: Run saved worksheet",
+    "command": "dbzed",
+    "args": ["run-worksheet"],
+    "save": "current",
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "DBZed: Add connection",
+    "command": "dbzed",
+    "args": ["add-connection"],
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "DBZed: Switch connection",
+    "command": "dbzed",
+    "args": ["switch-connection"],
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "DBZed: Inspect schema",
+    "command": "dbzed",
+    "args": ["inspect-schema"],
+    "reveal": "always",
+    "hide": "never"
+  }
+]
